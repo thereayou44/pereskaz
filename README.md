@@ -4,7 +4,7 @@
 
 Расширение для Chrome: краткий пересказ статей и YouTube-видео в боковой панели и вопросы по содержимому страницы. Работает с любым OpenAI-совместимым API: OpenRouter, OpenAI, Google Gemini, DeepSeek, Z.ai, MiniMax, Mistral, Groq, xAI, а также с локальными Ollama и LM Studio. Ключ свой, без аккаунтов и подписок.
 
-<!-- Сюда скриншот или гифку: ![Пересказчик](docs/demo.gif) -->
+<img width="1146" height="1316" alt="image" src="https://github.com/user-attachments/assets/b9f37c1e-7281-4bcc-b61c-e0a44d05bb30" />
 
 ## Возможности
 
