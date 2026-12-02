@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пересказчик</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header class="top">
+    <div class="page">
+      <span id="kind" class="kind"></span>
+      <div id="pageTitle" class="page-title">—</div>
+      <div id="pageInfo" class="page-info"></div>
+    </div>
+    <div class="top-actions">
+      <button id="btnReset" class="icon" title="Начать заново (заново прочитать страницу)" hidden>↻</button>
+      <button id="btnSettings" class="icon" title="Настройки">⚙</button>
+    </div>
+  </header>
+
+  <main id="chatView">
+    <div id="empty" class="empty">
+      <button id="btnSummarize" class="primary big">Пересказать</button>
+      <p class="hint">Или сразу задайте вопрос по странице внизу.</p>
+    </div>
+    <div id="messages" class="messages"></div>
+  </main>
+
+  <section id="settingsView" class="settings" hidden>
+    <h2>Настройки</h2>
+    <label>Провайдер
+      <select id="provider"></select>
+    </label>
+    <label>Адрес API
+      <input id="baseUrl" type="url" placeholder="https://example.com/v1" autocomplete="off" spellcheck="false">
+    </label>
+    <label>Ключ API
+      <div class="row">
+        <input id="apiKey" type="password" autocomplete="off" spellcheck="false">
+        <button id="btnShowKey" class="icon" title="Показать/скрыть">👁</button>
+      </div>
+    </label>
+    <p id="keyHint" class="hint"></p>
+    <label>Модель
+      <input id="model" list="models" spellcheck="false" placeholder="id модели">
+      <datalist id="models"></datalist>
+    </label>
+    <p id="modelHint" class="hint"></p>
+    <div class="row gap">
+      <button id="btnSave" class="primary">Сохранить</button>
+      <button id="btnCheckKey" title="Проверить ключ и загрузить список моделей">Проверить ключ</button>
+      <button id="btnClearCache">Очистить историю</button>
+    </div>
+    <div id="settingsStatus" class="status"></div>
+    <button id="btnBack" class="link">← Назад</button>
+  </section>
+
+  <footer id="composer" class="composer">
+    <textarea id="input" rows="1" placeholder="Спросить по странице… (Enter — отправить)"></textarea>
+    <button id="btnSend" class="primary" title="Отправить">➤</button>
+    <button id="btnStop" class="danger" title="Остановить" hidden>■</button>
+  </footer>
+
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>
